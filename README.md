@@ -35,7 +35,6 @@ This Tableau dashboard analyzes:
 
 ## Files Included
 - Tableau Workbook (.twbx)
-- Dataset
 - Dashboard screenshots
 
 ## Author
